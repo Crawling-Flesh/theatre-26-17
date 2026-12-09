@@ -1,0 +1,690 @@
+{
+ "A": [
+  {
+   "n": "Alona",
+   "r": "Estelle"
+  },
+  {
+   "n": "Anna-Maria",
+   "r": "Giulia"
+  },
+  {
+   "n": "Delphine",
+   "r": "Charlotte"
+  },
+  {
+   "n": "Didier",
+   "r": "Wagner"
+  },
+  {
+   "n": "Eva",
+   "r": "Joséphine"
+  },
+  {
+   "n": "Geneviève",
+   "r": "Sharon"
+  },
+  {
+   "n": "Jonas-Kai",
+   "r": "Alfred"
+  },
+  {
+   "n": "Laura",
+   "r": "Ducasse"
+  },
+  {
+   "n": "Manon",
+   "r": "Coco"
+  },
+  {
+   "n": "Maxime",
+   "r": "Angelo"
+  },
+  {
+   "n": "Sandra",
+   "r": "Ôdeline"
+  },
+  {
+   "n": "Sylvie",
+   "r": "La Maire"
+  },
+  {
+   "n": "Théo",
+   "r": "Félix"
+  }
+ ],
+ "S": [
+  {
+   "id": 1,
+   "t": "1. Qu’est-ce qu’ils foutent ?",
+   "a": [
+    "Didier",
+    "Geneviève",
+    "Sylvie"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 2,
+   "t": "2. Où sont les comédiantes ?",
+   "a": [
+    "Geneviève",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 3,
+   "t": "3. Aïe aïe aïe !",
+   "a": [
+    "Alona",
+    "Geneviève",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 4,
+   "t": "4. Toi, enfin toi !",
+   "a": [
+    "Alona",
+    "Laura",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 5,
+   "t": "5. Arrivée de Joséphine",
+   "a": [
+    "Eva",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 6,
+   "t": "6. La bagarre & La porte",
+   "a": [
+    "Eva",
+    "Geneviève",
+    "Maxime",
+    "Sylvie"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 7,
+   "t": "7. Ôdeline photos Félix",
+   "a": [
+    "Geneviève",
+    "Manon",
+    "Maxime",
+    "Sandra",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 8,
+   "t": "8. Angelo promet mariage à Ôdeline",
+   "a": [
+    "Laura",
+    "Maxime",
+    "Sandra"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 9,
+   "t": "9. Ôdeline promet mariage à Félix",
+   "a": [
+    "Laura",
+    "Sandra",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 10,
+   "t": "10. Mystère sur l’intrus",
+   "a": [
+    "Alona",
+    "Laura",
+    "Manon",
+    "Sandra",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 11,
+   "t": "11. Pas de soluce pour décor",
+   "a": [
+    "Alona",
+    "Manon",
+    "Maxime",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 12,
+   "t": "12. Wagner s’impatiente",
+   "a": [
+    "Alona",
+    "Didier",
+    "Geneviève",
+    "Jonas-Kai",
+    "Manon",
+    "Maxime",
+    "Sylvie"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 13,
+   "t": "13. Wagner se déclare à Estelle",
+   "a": [
+    "Alona",
+    "Delphine",
+    "Didier",
+    "Laura"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 14,
+   "t": "14. Ôdeline surprend Wagner et Estelle",
+   "a": [
+    "Alona",
+    "Didier",
+    "Sandra"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 15,
+   "t": "15. Ôdeline et Estelle parlent mariage",
+   "a": [
+    "Alona",
+    "Sandra"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 16,
+   "t": "16. Wagner suspicieux",
+   "a": [
+    "Alona",
+    "Didier",
+    "Sylvie"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 17,
+   "t": "17. Explications mariage Angelo-Estelle",
+   "a": [
+    "Alona",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 18,
+   "t": "18. Y’a d’la joie",
+   "a": [
+    "Alona",
+    "Didier",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime",
+    "Sandra",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 19,
+   "t": "19. Essai Joséphine",
+   "a": [
+    "Alona",
+    "Eva",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 20,
+   "t": "20. Ducasse assure",
+   "a": [
+    "Alona",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 21,
+   "t": "21. Ducasse est embauchée",
+   "a": [
+    "Alona",
+    "Eva",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 22,
+   "t": "22. La répète de Ducasse",
+   "a": [
+    "Eva",
+    "Jonas-Kai",
+    "Laura"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 23,
+   "t": "23. Ducasse s’y croit",
+   "a": [
+    "Alona",
+    "Eva",
+    "Jonas-Kai",
+    "Laura"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 24,
+   "t": "24. Ducasse s’y croit encore",
+   "a": [
+    "Laura",
+    "Manon"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 25,
+   "t": "25. C’est quoi le problème avec Estelle ?",
+   "a": [
+    "Didier",
+    "Laura",
+    "Manon",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 26,
+   "t": "26. Alfred essaie de se défiler",
+   "a": [
+    "Didier",
+    "Geneviève",
+    "Jonas-Kai",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 27,
+   "t": "27. Embrouille totale",
+   "a": [
+    "Alona",
+    "Geneviève",
+    "Jonas-Kai",
+    "Maxime",
+    "Sandra",
+    "Sylvie",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 28,
+   "t": "28. La méprise",
+   "a": [
+    "Didier",
+    "Geneviève",
+    "Jonas-Kai",
+    "Maxime",
+    "Sylvie"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 29,
+   "t": "29. L’explication",
+   "a": [
+    "Alona",
+    "Didier",
+    "Geneviève",
+    "Jonas-Kai",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 30,
+   "t": "30. Avant le drame",
+   "a": [
+    "Geneviève",
+    "Jonas-Kai",
+    "Laura",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 31,
+   "t": "31. Le drame",
+   "a": [
+    "Geneviève",
+    "Jonas-Kai",
+    "Laura",
+    "Maxime",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 32,
+   "t": "32. Le coup de feu",
+   "a": [
+    "Eva",
+    "Geneviève",
+    "Jonas-Kai",
+    "Laura",
+    "Maxime",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 33,
+   "t": "33. Vacciné pour l’hiver",
+   "a": [
+    "Eva",
+    "Geneviève",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime",
+    "Sandra",
+    "Sylvie",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 34,
+   "t": "34. La poule aux œufs d’or",
+   "a": [
+    "Alona",
+    "Delphine",
+    "Didier",
+    "Eva",
+    "Geneviève",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime",
+    "Sandra",
+    "Sylvie",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 35,
+   "t": "35. Epilogue",
+   "a": [
+    "Alona",
+    "Anna-Maria",
+    "Delphine",
+    "Didier",
+    "Eva",
+    "Geneviève",
+    "Jonas-Kai",
+    "Laura",
+    "Manon",
+    "Maxime",
+    "Sandra",
+    "Sylvie",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 36,
+   "t": "Interview 01",
+   "a": [
+    "Delphine",
+    "Didier"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 37,
+   "t": "Interview 02",
+   "a": [
+    "Delphine",
+    "Maxime"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 38,
+   "t": "Interview 03",
+   "a": [
+    "Delphine",
+    "Sandra"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 39,
+   "t": "Interview 04",
+   "a": [
+    "Delphine",
+    "Jonas-Kai"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 40,
+   "t": "Interview 05",
+   "a": [
+    "Delphine",
+    "Geneviève"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 41,
+   "t": "Interview 06",
+   "a": [
+    "Delphine",
+    "Alona"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 42,
+   "t": "Interview 07",
+   "a": [
+    "Delphine",
+    "Théo"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 43,
+   "t": "Interview 08",
+   "a": [
+    "Delphine",
+    "Manon"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 44,
+   "t": "Interview 09",
+   "a": [
+    "Delphine",
+    "Sylvie"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 45,
+   "t": "Interview 10",
+   "a": [
+    "Delphine",
+    "Laura"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 46,
+   "t": "Interview 11",
+   "a": [
+    "Delphine",
+    "Eva"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 47,
+   "t": "Interview 12",
+   "a": [
+    "Delphine",
+    "Anna-Maria"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  },
+  {
+   "id": 48,
+   "t": "Interview 13",
+   "a": [
+    "Delphine"
+   ],
+   "p": "",
+   "m": "",
+   "c": ""
+  }
+ ],
+ "D": [
+  1,
+  5,
+  47,
+  7,
+  12,
+  15,
+  22
+ ]
+}
