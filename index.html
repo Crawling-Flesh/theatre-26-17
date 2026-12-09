@@ -2,55 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8"><title>Théâtre 26-17</title>
 <meta name="claude:search" content="Site de suivi d’un cours de théâtre : déroulé des scènes, rôles, acteurs, accessoires et costumes. Pensé pour le téléphone, avec filtre par acteur, version courte pour le 15/12 et petit espace admin.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>
-:root{--bg:#faf6f1;--card:#fff;--tx:#2a1f24;--mut:#7a6a70;--ac:#7d1d3f;--gd:#b8893b;--bd:#e8ddd2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17111a;--card:#231a27;--tx:#f1e8ec;--mut:#a897a0;--ac:#e0708f;--gd:#d9aa5a;--bd:#38293e;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#17111a;--card:#231a27;--tx:#f1e8ec;--mut:#a897a0;--ac:#e0708f;--gd:#d9aa5a;--bd:#38293e;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;padding:10px 14px 0;border-bottom:1px solid var(--bd)}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0}
-h1{font-size:22px;color:var(--ac)}h1 span{color:var(--gd)}
-h3{font-size:16px;font-weight:600}
-nav{display:flex;gap:4px;margin-top:6px}
-nav button{flex:1;background:none;border:0;border-bottom:3px solid transparent;padding:10px 4px;font:inherit;color:var(--mut);cursor:pointer}
-nav button.on{color:var(--ac);border-color:var(--ac);font-weight:600}
-main{max-width:720px;margin:0 auto;padding:12px 14px 40px}
-.seg{display:flex;border:1px solid var(--bd);border-radius:10px;overflow:hidden;margin-bottom:10px}
-.seg button{flex:1;padding:10px;border:0;background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
-.seg button.on{background:var(--ac);color:#fff}
-input[type=search],input[type=text],input:not([type]),textarea{width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);font:inherit}
-.who{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:thin}
-.who button{flex:none;padding:6px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:14px;cursor:pointer}
-.who button.on{background:var(--gd);border-color:var(--gd);color:#fff}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin-bottom:10px}
-article.card{cursor:pointer}
-.hd{display:flex;gap:10px;align-items:center;margin-bottom:8px}
-.num{font:700 15px Georgia,serif;min-width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;flex:none}
-.chips{display:flex;flex-wrap:wrap;gap:5px}
-.chip{display:inline-flex;gap:4px;align-items:baseline;padding:3px 9px;border-radius:99px;font-size:13px;background:hsl(var(--h) 60% 50%/.15)}
-.chip i{font-style:normal;font-size:11px;opacity:.7}
-.chip.on{background:hsl(var(--h) 60% 50%/.45);font-weight:600}
-dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;border-top:1px dashed var(--bd);padding-top:10px}
-dt{color:var(--mut)}dd{margin:0}
-.mut{color:var(--mut);font-size:14px}
-.act{display:flex;gap:12px;align-items:center}
-.act>:nth-child(2){flex:1}
-.av{width:42px;height:42px;border-radius:50%;background:hsl(var(--h) 55% 45%);color:#fff;display:grid;place-items:center;font:700 18px Georgia,serif;flex:none}
-.cn{text-align:right;font-size:14px}.cn b{font-size:20px;color:var(--ac)}
-.btn,.sm,.ar button{padding:8px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
-.btn{background:var(--ac);border-color:var(--ac);color:#fff}
-.ar{display:flex;gap:8px;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--bd);font-size:14px}
-.ar>span:last-child{display:flex;gap:4px;align-items:center;flex:none}
-.ar button{padding:4px 9px}
-label{display:block;margin:8px 0;font-size:14px;color:var(--mut)}
-label input{margin-top:3px}
-.chk{display:inline-flex;gap:4px;align-items:center;margin:2px 8px 2px 0;color:var(--tx)}
-.chk input{width:auto;margin:0}
-textarea{height:120px;font:12px monospace}
-code{font-size:12px;word-break:break-all;user-select:all}</style></head><body>
+<link rel="stylesheet" href="style.css"></head><body>
 <header><h1>🎭 Théâtre <span>26-17</span></h1><nav id="nav"></nav></header>
 <main id="app"></main>
 <script>
@@ -68,28 +20,28 @@ const lockV=()=>`<h2>Admin</h2><div class="card"><label>Mot de passe<input id="p
 let view=location.hash=="#admin"?"admin":"run",mode="full",who="",q="",open=new Set(),editId=0,arm=0;
 const byId=id=>S.S.find(s=>s.id===id);
 const role=n=>(S.A.find(a=>a.n===n)||{}).r||n;
-const hue=n=>Math.max(0,S.A.findIndex(a=>a.n===n))*29;
+const hue=n=>Math.round((345+Math.max(0,S.A.findIndex(a=>a.n===n))*360/S.A.length)%360);
 const chip=n=>`<span class="chip${who===n?" on":""}" style="--h:${hue(n)}">${esc(role(n))}<i>${esc(n)}</i></span>`;
 const val=v=>v?esc(v):'<span class="mut">à définir</span>';
 function items(){const L=mode=="d15"?S.D.map(byId).filter(Boolean):S.S,k=q.trim().toLowerCase();return L.map((s,i)=>[s,i+1]).filter(([s])=>(!who||s.a.includes(who))&&(!k||s.t.toLowerCase().includes(k)))}
 function list(){const r=items();$("#list").innerHTML=r.length?r.map(([s,k])=>`<article class="card" data-act="tog" data-id="${s.id}"><div class="hd"><b class="num">${k}</b><h3>${esc(s.t.replace(/^\d+\.\s*/,""))}</h3></div><div class="chips">${s.a.map(chip).join("")}</div>${open.has(s.id)?`<dl><dt>Pages</dt><dd>${val(s.p)}</dd><dt>Accessoires</dt><dd>${val(s.m)}</dd><dt>Costumes</dt><dd>${val(s.c)}</dd></dl>`:""}</article>`).join(""):'<p class="mut">Aucune scène.</p>'}
-const runV=()=>`<div class="seg"><button class="${mode=="full"?"on":""}" data-act="mode" data-n="full">Complet · ${S.S.length}</button><button class="${mode=="d15"?"on":""}" data-act="mode" data-n="d15">15/12 · ${S.D.length}</button></div><input id="q" type="search" placeholder="Chercher une scène…" value="${esc(q)}"><div class="who"><button class="${who?"":"on"}" data-act="who" data-n="">Tous</button>${S.A.map(a=>`<button class="${who==a.n?"on":""}" data-act="who" data-n="${esc(a.n)}">${esc(a.n)}</button>`).join("")}</div><div id="list"></div>`;
+const runV=()=>`<div class="bar"><div class="seg"><button class="${mode=="full"?"on":""}" data-act="mode" data-n="full">Complet · ${S.S.length}</button><button class="${mode=="d15"?"on":""}" data-act="mode" data-n="d15">15/12 · ${S.D.length}</button></div><input id="q" type="search" placeholder="Chercher une scène…" value="${esc(q)}"></div><div class="who"><button class="${who?"":"on"}" style="--h:270" data-act="who" data-n="">Tous</button>${S.A.map(a=>`<button class="${who==a.n?"on":""}" style="--h:${hue(a.n)}" data-act="who" data-n="${esc(a.n)}">${esc(a.n)}</button>`).join("")}</div><div id="list"></div>`;
 const cnt=n=>S.S.filter(s=>s.a.includes(n)).length,cnt15=n=>S.D.map(byId).filter(s=>s&&s.a.includes(n)).length;
-const actV=()=>S.A.map(a=>`<article class="card act" style="--h:${hue(a.n)}"><div class="av">${esc(a.r[0]||"?")}</div><div><h3>${esc(a.r)}</h3><div class="mut">${esc(a.n)}</div></div><div class="cn"><b>${cnt(a.n)}</b> scènes<br><span class="mut">${cnt15(a.n)} le 15/12</span></div><button class="sm" data-act="who" data-n="${esc(a.n)}">Voir</button></article>`).join("");
+const actV=()=>'<div class="grid">'+S.A.map(a=>`<article class="card act" style="--h:${hue(a.n)}"><div class="av">${esc(a.r[0]||"?")}</div><div><h3>${esc(a.r)}</h3><div class="mut">${esc(a.n)}</div></div><div class="cn"><b>${cnt(a.n)}</b> scènes<br><span class="mut">${cnt15(a.n)} le 15/12</span></div><button class="sm" data-act="who" data-n="${esc(a.n)}">Voir</button></article>`).join("")+'</div>';
 function admin(){const e=S.S.find(s=>s.id===editId)||{t:"",a:[],p:"",m:"",c:""};
-return `<h2>Admin</h2><p class="mut">Brouillon enregistré dans ce navigateur. Pour publier : copie les données en bas, colle-les dans <code>data.json</code> sur GitHub, puis « Abandonner le brouillon ».</p><p><button class="sm" data-act="lock">Verrouiller</button></p>
+return `<h2>Admin</h2><p class="mut">Brouillon enregistré dans ce navigateur. Pour publier : copie les données en bas, colle-les dans <code>data.json</code> sur GitHub, puis « Abandonner le brouillon ».</p><p><button class="sm" data-act="lock">Verrouiller</button></p><div class="adm">
 <div class="card"><h3>${editId?"Modifier":"Ajouter"} une scène</h3><label>Titre<input id="f_t" value="${esc(e.t)}"></label><div>${S.A.map(a=>`<label class="chk"><input type="checkbox" name="fa" value="${esc(a.n)}" ${e.a.includes(a.n)?"checked":""}>${esc(a.n)}</label>`).join("")}</div><label>Pages<input id="f_p" value="${esc(e.p)}"></label><label>Accessoires<input id="f_m" value="${esc(e.m)}"></label><label>Costumes<input id="f_c" value="${esc(e.c)}"></label><button class="btn" data-act="saveS">Enregistrer</button> ${editId?'<button class="sm" data-act="cancel">Annuler</button>':""}</div>
 <div class="card"><h3>Scènes</h3>${S.S.map(s=>`<div class="ar"><span>${esc(s.t)}</span><span><label class="chk"><input type="checkbox" data-act="d15" data-id="${s.id}" ${S.D.includes(s.id)?"checked":""}>15/12</label><button data-act="up" data-id="${s.id}">↑</button><button data-act="dn" data-id="${s.id}">↓</button><button data-act="edit" data-id="${s.id}">✎</button><button data-act="del" data-id="${s.id}">${arm=="d"+s.id?"Sûr ?":"✕"}</button></span></div>`).join("")}</div>
 <div class="card"><h3>Ordre du 15/12</h3>${S.D.map(id=>byId(id)).filter(Boolean).map(s=>`<div class="ar"><span>${esc(s.t)}</span><span><button data-act="dup" data-id="${s.id}">↑</button><button data-act="ddn" data-id="${s.id}">↓</button></span></div>`).join("")}</div>
 <div class="card"><h3>Acteurs et rôles</h3>${S.A.map((a,i)=>`<div class="ar"><input data-act="an" data-i="${i}" value="${esc(a.n)}"><input data-act="ar" data-i="${i}" value="${esc(a.r)}"></div>`).join("")}<p><button class="sm" data-act="addA">+ Ajouter un·e acteur·ice</button></p></div>
-<div class="card"><h3>Données</h3><textarea id="json">${esc(JSON.stringify(S))}</textarea><p><button class="btn" data-act="copy">Copier</button> <button class="sm" data-act="load">Charger</button> <button class="sm" data-act="reset">${arm=="r"?"Confirmer ?":"Abandonner le brouillon"}</button></p></div>`}
+<div class="card"><h3>Données</h3><textarea id="json">${esc(JSON.stringify(S))}</textarea><p><button class="btn" data-act="copy">Copier</button> <button class="sm" data-act="load">Charger</button> <button class="sm" data-act="reset">${arm=="r"?"Confirmer ?":"Abandonner le brouillon"}</button></p></div></div>`}
 function render(){$("#nav").innerHTML=[["run","Déroulé"],["act","Acteurs"]].concat(location.hash=="#admin"?[["admin","Admin"]]:[]).map(([v,l])=>`<button class="${view==v?"on":""}" data-act="view" data-n="${v}">${l}</button>`).join("");$("#app").innerHTML=view=="run"?runV():view=="act"?actV():okS?admin():lockV();if(view=="run")list()}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(!t||t.matches("input"))return;const a=t.dataset.act,n=t.dataset.n,id=+t.dataset.id;
 const mv=(r,i,d)=>{const j=i+d;if(i>=0&&j>=0&&j<r.length)[r[i],r[j]]=[r[j],r[i]]};
 if(a=="tog"){open.has(id)?open.delete(id):open.add(id);list();return}
 if(a=="unlock"){tryUnlock();return}
 if(a=="copy"){const x=$("#json");x.select();try{navigator.clipboard.writeText(x.value)}catch(z){}return}
-if(a=="view")view=n;else if(a=="mode")mode=n;else if(a=="who"){who=n;view="run"}
+if(a=="view")view=n;else if(a=="mode")mode=n;else if(a=="who"){who=(view=="run"&&who===n)?"":n;view="run"}
 else if(a=="edit"){editId=id;scrollTo(0,0)}else if(a=="cancel")editId=0;
 else if(a=="saveS"){const f={t:$("#f_t").value.trim(),a:[...document.querySelectorAll("[name=fa]:checked")].map(x=>x.value),p:$("#f_p").value,m:$("#f_m").value,c:$("#f_c").value};if(!f.t)return;if(editId){Object.assign(byId(editId),f);editId=0}else S.S.push({id:Math.max(0,...S.S.map(s=>s.id))+1,...f});save()}
 else if(a=="del"){if(arm=="d"+id){S.S=S.S.filter(s=>s.id!=id);S.D=S.D.filter(x=>x!=id);arm=0;save()}else arm="d"+id}
